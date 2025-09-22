@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Medical Consultation Booking</title> 
+    <link rel="stylesheet" href="bill.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+   
+</head>
+<body>
+    <div class="container">
+        <div class="breadcrumb">
+            Home Page > Booking Page
+        </div>
+        
+        <div class="left-section">
+            <div class="doctor-card">
+                <div class="doctor-avatar">AD</div>
+                <div class="doctor-info">
+                    <p id="h3"> Arghya Das</p>
+                    <p>+91 8116964765</p>
+                    <p>36/AT Ashoknagar Kalyangarh, India</p>
+                </div>
+            </div>
+            
+            <div class="consultation-card">
+                <div class="consultation-header">
+                    <div>
+                        <h3>Video Consultation</h3>
+                        <p class="consultation-price">₹2,000.00</p>
+                    </div>
+                    <div class="date-badge">2nd August, 2025</div>
+                </div>
+            </div>
+            
+            <div class="add-ons">
+                <h3>Add-on</h3>
+                
+                <div class="addon-item">
+                    <div class="addon-info">
+                        <h4>Video Consultation</h4>
+                        <p>₹2,000.00</p>
+                    </div>
+                    <div class="addon-controls">
+                        <div class="quantity-control">
+                            <button class="qty-btn">-</button>
+                            <span>1</span>
+                            <button class="qty-btn">+</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="addon-item">
+                    <div class="addon-info">
+                        <h4>Physiotherapy Treatment</h4>
+                        <p>₹2,000.00</p>
+                    </div>
+                    <div class="addon-controls">
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+                
+                <div class="addon-item">
+                    <div class="addon-info">
+                        <h4>Hydrotherapy Treatment</h4>
+                        <p>₹3,000.00</p>
+                    </div>
+                    <div class="addon-controls">
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+                
+                <div class="addon-item">
+                    <div class="addon-info">
+                        <h4>Needling Treatment</h4>
+                        <p>₹2,000.00</p>
+                    </div>
+                    <div class="addon-controls">
+                        <button class="add-btn">+</button>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="terms-section">
+                <h3>Terms & Conditions - Appointment Booking</h3>
+                <ol class="terms-list">
+                    <li><strong>Appointment Timing:</strong> Please arrive at least 10 minutes before your scheduled time to avoid delays.</li>
+                    <li><strong>Rescheduling/Cancellation:</strong> Appointments must be rescheduled or canceled at least 6 hours in advance. Last-minute cancellations may incur a consultation fee.</li>
+                    <li><strong>Late Arrival:</strong> If you arrive more than 15 minutes late, your appointment may be rescheduled based on the doctor's availability.</li>
+                    <li><strong>Consultation Fee:</strong> All consultation and appointment charges must be paid at the clinic. Charges may vary depending on the service.</li>
+                    <li><strong>Follow-up Policy:</strong> Follow-up consultations, if any, should be done within the advised period for best results.</li>
+                    <li><strong>Medical Records:</strong> Please carry any relevant previous reports or prescriptions during your visit.</li>
+                    <li><strong>Emergency Cases:</strong> In case of emergencies, priority may be given to critical patients.</li>
+                </ol>
+                <p class="confirmation">By confirming your appointment, you agree to the above terms.</p>
+            </div>
+        </div>
+        
+        <div class="right-section">
+            <div class="promo-banner">
+                <div class="promo-icon">📅</div>
+                <div>
+                    <strong>You will also get a </strong>Free follow-up for 7 days<strong> with this <br>consultation.</strong>
+                </div>
+            </div>
+            
+            <div class="appointment-details">
+                <div class="detail-item">
+                    <div class="icon">🕐</div>
+                    <h4>04:00 PM</h4>
+                    <p>Wednesday</p>
+                   
+                </div>
+                <div class="detail-item">
+                    <div class="icon">📅</div>
+                    <h4>16th June, <br>2025</h4>
+                    <p></p>
+                </div>
+                <div class="detail-item">
+                    <div class="icon">📹</div>
+                    <h4>Video</h4>
+                    <p>Consultation</p>
+                </div>
+            </div>
+            
+            <div class="bill-details">
+                <h3>Bill Details</h3>
+                <div class="bill-item">
+                    <span>Bill Details</span>
+                    <span id="subtotal">₹2,000.00</span>
+                </div>
+                <div class="bill-item">
+                    <span>Consultation fee</span>
+                    <span id="consultation-discount">-₹200.00</span>
+                </div>
+                <div class="bill-item">
+                    <span>Health cash</span>
+                    <span id="health-cash">-₹100.00</span>
+                </div>
+                <div class="bill-item">
+                    <span>Coupon code</span>
+                    <span id="coupon-code">-₹50.00</span>
+                </div>
+                <div class="bill-item">
+                    <span>Service fee & tax</span>
+                    <span id="service-fee">₹35.00</span>
+                </div>
+                <div class="bill-item">
+                    <span>Platform fee</span>
+                    <span id="platform-fee">₹2.00</span>
+                </div>
+                <div class="bill-item total">
+                    <span>Total payable amount</span>
+                    <span id="total-amount">₹1,686.00</span>
+                </div>
+            </div>
+            
+            <div class="savings-banner">
+                <div class="savings-wave" aria-hidden="true">
+                    <svg viewBox="0 0 120 12" preserveAspectRatio="none">
+                        <path d="M0 12
+                                 Q 5 0 10 12
+                                 T 20 12
+                                 T 30 12
+                                 T 40 12
+                                 T 50 12
+                                 T 60 12
+                                 T 70 12
+                                 T 80 12
+                                 T 90 12
+                                 T 100 12
+                                 T 110 12
+                                 T 120 12
+                                 L 120 0 L 0 0 Z" fill="#ffffff"/>
+                    </svg>
+                </div>
+                <div class="savings-icon" aria-hidden="true">💸</div>
+                <span class="savings-text">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;You have saved <strong id="savings-amount">₹250.00</strong> on this appointment</span>
+                <span class="savings-pill">Great deal</span>
+            </div>
+            
+            <div class="discount-offer">
+               
+                    <div> <img src="left.jpg" alt="card image" id="img" height="150px" width="85px"></div>
+                   <div>
+               <h3>Get 15% discount on Credit Card.</h3>
+            <p id="textlow"> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Get 15% discount on top banks Credit Card</p>
+                </div>
+                <br>
+                <p class="promo-code">ALEXA25</p>
+            </div>
+            
+            <button class="continue-btn">Continue & Pay</button>
+        </div>
+    </div>
+    
+    <script>
+        // Robust add-on quantity handlers and dynamic bill calculation
+        document.addEventListener('DOMContentLoaded', function() {
+            const addOnsContainer = document.querySelector('.add-ons');
+            const INR = new Intl.NumberFormat('en-IN', { style: 'currency', currency: 'INR', minimumFractionDigits: 2 });
+
+            // Fixed adjustments
+            const adjustments = {
+                consultationDiscount: 200,
+                healthCash: 100,
+                coupon: 50,
+                serviceFee: 35,
+                platformFee: 2
+            };
+
+            // Cache bill nodes
+            const subtotalEl = document.getElementById('subtotal');
+            const consultationEl = document.getElementById('consultation-discount');
+            const healthCashEl = document.getElementById('health-cash');
+            const couponEl = document.getElementById('coupon-code');
+            const serviceFeeEl = document.getElementById('service-fee');
+            const platformFeeEl = document.getElementById('platform-fee');
+            const totalEl = document.getElementById('total-amount');
+
+            // Initialize fixed fields
+            consultationEl.textContent = '-' + INR.format(adjustments.consultationDiscount).replace('₹\u00a0','₹');
+            healthCashEl.textContent = '-' + INR.format(adjustments.healthCash).replace('₹\u00a0','₹');
+            couponEl.textContent = '-' + INR.format(adjustments.coupon).replace('₹\u00a0','₹');
+            serviceFeeEl.textContent = INR.format(adjustments.serviceFee).replace('₹\u00a0','₹');
+            platformFeeEl.textContent = INR.format(adjustments.platformFee).replace('₹\u00a0','₹');
+
+            function getItemPrice(addonItem) {
+                const priceText = addonItem.querySelector('.addon-info p').textContent;
+                const numeric = priceText.replace(/[^0-9.]/g, '');
+                return parseFloat(numeric) || 0;
+            }
+
+            function formatINR(amount) {
+                return INR.format(amount).replace('₹\u00a0','₹');
+            }
+
+            function isBaseItem(addonItem) {
+                // First add-on item in DOM is the base consultation with mandatory min qty 1
+                const all = Array.from(document.querySelectorAll('.add-ons .addon-item'));
+                return all.indexOf(addonItem) === 0;
+            }
+
+            function updateBill() {
+                let subtotal = 0;
+                document.querySelectorAll('.add-ons .addon-item').forEach(item => {
+                    const controls = item.querySelector('.quantity-control');
+                    if (!controls) return;
+                    const qty = parseInt(controls.querySelector('span').textContent) || 0;
+                    subtotal += qty * getItemPrice(item);
+                });
+
+                subtotalEl.textContent = formatINR(subtotal);
+
+                const total = subtotal
+                    - adjustments.consultationDiscount
+                    - adjustments.healthCash
+                    - adjustments.coupon
+                    + adjustments.serviceFee
+                    + adjustments.platformFee;
+                totalEl.textContent = formatINR(total);
+
+                // Savings shown equals total discounts applied
+                const savings = adjustments.consultationDiscount + adjustments.healthCash + adjustments.coupon;
+                const savingsEl = document.getElementById('savings-amount');
+                if (savingsEl) savingsEl.textContent = formatINR(savings);
+            }
+
+            // Event delegation for all add/qty buttons inside add-ons
+            addOnsContainer.addEventListener('click', function(e) {
+                const target = e.target;
+                const addonItem = target.closest('.addon-item');
+                if (!addonItem) return;
+
+                // Handle + button to add item
+                if (target.classList.contains('add-btn')) {
+                    const controls = addonItem.querySelector('.addon-controls');
+                    controls.innerHTML = '<div class="quantity-control"><button class="qty-btn">-</button><span>1</span><button class="qty-btn">+</button></div>';
+                    updateBill();
+                    return;
+                }
+
+                // Handle quantity +/-
+                if (target.classList.contains('qty-btn')) {
+                    const increment = target.textContent.trim() === '+';
+                    const controls = target.closest('.quantity-control');
+                    const qtySpan = controls.querySelector('span');
+                    let qty = parseInt(qtySpan.textContent) || 0;
+
+                    if (increment) {
+                        qty += 1;
+                    } else {
+                        // enforce minimum 1 for base item
+                        if (isBaseItem(addonItem)) {
+                            qty = Math.max(1, qty - 1);
+                        } else {
+                            qty = Math.max(0, qty - 1);
+                        }
+                    }
+
+                    if (qty === 0 && !isBaseItem(addonItem)) {
+                        // revert to single add button for optional items
+                        const parent = addonItem.querySelector('.addon-controls');
+                        parent.innerHTML = '<button class="add-btn">+</button>';
+                        updateBill();
+                        return;
+                    }
+
+                    qtySpan.textContent = String(qty);
+                    updateBill();
+                }
+            });
+
+            // Initial calculation on load
+            updateBill();
+        });
+    </script>
+</body>
+</html>
